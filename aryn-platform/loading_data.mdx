@@ -4,7 +4,7 @@ description: 'Creating DocSets and adding documents to Aryn'
 icon: 'upload'
 ---
 
-Aryn stores documents in DocSets, which can scale to millions of documents. When adding a document to Aryn, it automatically parses and chunks it into labeled Elements (e.g. Section Header, Table, Image, Text, and more), and stores this JSON respresentation as a Document along with the original document. It uses Aryn's [DocParse technology](https://www.aryn.ai/docparse) under the hood to do this, and there are a variety of options like OCR, Image Summarization, and more you can choose to enable. 
+Aryn stores documents in DocSets, which can scale to millions of documents. When adding a document to Aryn, it automatically parses and chunks it into labeled Elements (e.g. Section Header, Table, Image, Text, and more), and stores this JSON representation as a Document along with the original document. It uses Aryn's [DocParse technology](https://www.aryn.ai/docparse) under the hood to do this, and there are a variety of options like OCR, Image Summarization, and more you can choose to enable. 
 
 Aryn indexes the Documents in your DocSets in scalable vector and keyword indexes.
 
@@ -30,7 +30,7 @@ Use the [create_docset](https://docs.aryn.ai/sdk-reference/storage#example) func
 
 When adding documents to your DocSet, Aryn automatically parses and processes them using its compound AI model [DocParse technology](https://www.aryn.ai/docparse). This includes segmentation, OCR, table extraction, image summarization, chunking, vector embedding, and more. 
 
-Once a document is added to an Aryn DocSet, Aryn will store an it using an internal structured representation called [Document](docparse/output_structure#json-format). This is the same output format of DocParse and how documents are stored in [Sycamore DocSets](https://sycamore.readthedocs.io/en/stable/sycamore/APIs/document.html). This structured representation contains a list of Elements (images, tables, text, etc.) found within the document as well as a map of document Properties.
+Once a document is added to an Aryn DocSet, Aryn will store it using an internal structured representation called [Document](/docparse/output_structure#json-format). This is the same output format of DocParse and how documents are stored in [Sycamore DocSets](https://sycamore.readthedocs.io/en/stable/sycamore/APIs/document.html). This structured representation contains a list of Elements (images, tables, text, etc.) found within the document as well as a map of document Properties.
 
 Processed documents are structured in the Document format, and added to your DocSet.
 

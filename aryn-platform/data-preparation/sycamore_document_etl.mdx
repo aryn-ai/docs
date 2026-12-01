@@ -31,7 +31,7 @@ docset.embed(OpenAIEmbedder(model_name="text-embedding-3-small"))
 
 Your Sycamore ETL pipeline may extract Properties using LLM-powered transforms or enrich your Documents with metadata from other data sources. For Aryn to use these Properties with its query engine, your Sycamore job will also need to update the Aryn DocSet Properties Schema, which it does with the ```update_properties_schema``` parameter. By default, this is set to ```True```.
 
-Sycamore only adds Property ```name``` and ```value``` to Aryn's Property Schema, so you will need to update other fields like ```description``` directly in the Property Schema. You can do that with the [```update_docset```](https://docs.aryn.ai/api-reference/docset/update-docset) API, get the current Properties Schema (using [```get_docset```](https://docs.aryn.ai/api-reference/docset/get-docset)), add the additional paramters (like ```description), and the pass in a new Properties Schema with the added values.
+Sycamore only adds Property ```name``` and ```value``` to Aryn's Property Schema, so you will need to update other fields like ```description``` directly in the Property Schema. You can do that with the [```update_docset```](https://docs.aryn.ai/api-reference/docset/update-docset) API, get the current Properties Schema (using [```get_docset```](https://docs.aryn.ai/api-reference/docset/get-docset)), add the additional parameters (like ```description), and the pass in a new Properties Schema with the added values.
 
 
 **Writing to an existing Aryn DocSet**
