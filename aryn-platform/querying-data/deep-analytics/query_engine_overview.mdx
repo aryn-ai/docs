@@ -8,7 +8,7 @@ Aryn's query engine consists of a number of pieces that work together to provide
 
 A query can be executed in two modes: `Deep Analytics` and `RAG`. `Deep Analytics` mode will generate a query plan for your query, which you can then run or edit before executing — this is ideal for complex queries that require multiple steps and operations on the data. `RAG` mode will retrieve relevant documents and generate a natural language response based on those documents — this is ideal for simpler queries that do not require complex query plans and this could also be useful for querying a small set of documents. In the Workspaces UI, you can toggle between these two modes using the `Deep Analytics` toggle in the query box. In the Aryn SDK, you can specify the mode using the `rag_mode` parameter in the `query` method of the `Client` class.
 
-If you want to just get started querying your data, you don't need to know all of these specifics - just [use the Workspaces UI](aryn-platform/querying-data/deep-analytics/using_workspaces). 
+If you want to just get started querying your data, you don't need to know all of these specifics - just [use the Workspaces UI](/aryn-platform/querying-data/deep-analytics/using_workspaces). 
 
 ## Query planning
 
@@ -59,7 +59,7 @@ After plan rewriting and optimization, the logical query plan is compiled into t
 
 ### Output
 
-Aryn will return a [result](aryn-platform/querying-data/deep-analytics/query_engine_overview#query-result) and [trace](aryn-platform/querying-data/deep-analytics/query_engine_overview#query-trace) from a query execution. You can also choose to stream the query trace during execution.
+Aryn will return a [result](/aryn-platform/querying-data/deep-analytics/query_engine_overview#query-result) and [trace](/aryn-platform/querying-data/deep-analytics/query_engine_overview#query-trace) from a query execution. You can also choose to stream the query trace during execution.
 
 #### Query result
 
