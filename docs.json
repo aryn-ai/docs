@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Aryn Documentation",
-  "description": "Aryn is an agentic unstructured data warehouse that enables deep analyitcs and seach on documents at scale.",
+  "description": "Aryn is an agentic unstructured data warehouse that enables deep analytics and search on documents at scale.",
   "colors": {
     "primary": "#417586",
     "light": "#417586",
